@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*~
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+node_modules/
+dist/
+
+# Runtime output
+data/
+logs/
+__azurite_db_*.json
+__blobstorage__/
+AzuriteConfig
+
+# Azure Functions local secrets
+backend/azure-functions/local.settings.json

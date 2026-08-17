@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "IOTHUB_EVENTHUB_CONNECTION_STRING": "Endpoint=sb://...;SharedAccessKeyName=...;SharedAccessKey=...;EntityPath=...",
+    "IOTHUB_EVENTHUB_NAME": "your-event-hub-compatible-name",
+    "STATE_TABLE_CONNECTION_STRING": "UseDevelopmentStorage=true",
+    "FRONTEND_ALLOWED_ORIGINS": "http://localhost:5173,http://127.0.0.1:5173,http://localhost:8080,http://127.0.0.1:8080"
+  }
+}

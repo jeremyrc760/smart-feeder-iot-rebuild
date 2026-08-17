@@ -1,0 +1,15 @@
+.git/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+device/.venv/
+frontend/node_modules/
+frontend/dist/
+backend/azure-functions/local.settings.json
+device/.env
+device/.env.*
+!device/.env.example
+__azurite_db_*.json
+__blobstorage__/
+AzuriteConfig

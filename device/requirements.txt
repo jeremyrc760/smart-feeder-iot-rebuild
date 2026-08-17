@@ -1,0 +1,4 @@
+# Azure IoT Hub device SDK.
+# Phase 1 console mode can run without installing this package.
+azure-iot-device>=2.14.0
+python-dotenv>=1.0.1
